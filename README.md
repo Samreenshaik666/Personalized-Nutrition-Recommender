@@ -1,21 +1,76 @@
-# Personalized Nutrition Recommender System using Gut Microbiome Data
+# Personalized Nutrition Recommender System Using Gut Microbiome Data
 
-## Project Status & Overview
-In my project, I have successfully implemented the core pipeline including:
-* **FastAPI Backend** 
-* **Microbiome-based Diet Prediction**
-* **Recommendation Engine** that maps diet types to specific food suggestions.
+An AI-powered Personalized Nutrition Recommender System that uses gut microbiome data to provide personalized dietary recommendations and nutrition insights.
 
-Overall, the system is fully functional at a basic level, and it is architecturally designed to be easily scalable into a real production-level application.
+## 📌 Project Overview
 
-### Why Mock Data and Rule-Based Logic?
-Currently, some advanced features like real WhatsApp API integration, GPT-based explanation generation, and a fully trained LightGBM model have purposefully not yet been implemented.
+The project aims to provide personalized nutrition recommendations based on gut microbiome information. It includes a frontend interface, FastAPI backend, microbiome-based diet prediction, and a recommendation engine that maps diet types to specific food suggestions.
 
-The reason is that this project was developed as a **prototype/MVP**. The primary focus was first on building a visually and architecturally complete working flow from user input to recommendation output. For simplicity, speed, and demonstration of the development stack, I used custom mock data and rule-based logic to substitute external boundaries.
+The system demonstrates an end-to-end prototype, from user input to personalized recommendation output.
 
-### Future Improvements Roadmap
-As part of future improvements, I plan to:
-- **Integrate real-time communications**: Hook up real WhatsApp APIs (like Twilio).
-- **LLM Integrations**: Connect to OpenAI GPT APIs for fully dynamic and intelligent explanations.
-- **Machine Learning Expansion**: Currently, the system uses a synthetic microbiome dataset to demonstrate the end-to-end pipeline. As a next step, we plan to integrate a realistic dataset such as data from the Human Microbiome Project (HMP). This will improve the model's accuracy, allow more meaningful insights, and make the system closer to real-world applications. The architecture is already designed to support such datasets with minimal changes.
-- **Frontend Enhancements**: Enhance the frontend with deeper interactive UI elements, robust charts, and persistent user features (e.g. Chat History, Profiles).
+## 🚀 Key Features
+
+- FastAPI backend for handling application requests.
+- Microbiome-based diet prediction.
+- Recommendation engine for suggesting suitable food options.
+- Personalized dietary recommendations.
+- Interactive frontend interface.
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- JavaScript
+- CSS
+
+### Backend
+- Python
+- FastAPI
+
+### Machine Learning
+- LightGBM model artifacts
+- Data preprocessing
+- Gut microbiome-based prediction
+
+## 📂 Project Structure
+
+```text
+Personalized-Nutrition-Recommender/
+│
+├── backend/
+│   ├── requirements.txt
+│   ├── obesity_lgbm_model.pkl
+│   ├── obesity_feature_columns.pkl
+│   ├── obesity_label_encoder.pkl
+│   └── preprocessor.pkl
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
+
+## 🔍 Current Implementation Status
+
+The project is developed as a prototype/MVP, focusing on building a functional workflow from user input to recommendation output.
+
+Some advanced features, including real WhatsApp API integration and GPT-based dynamic explanation generation, are not yet implemented.
+
+The project currently uses mock data and rule-based logic for certain recommendation workflows.
+
+## 🔮 Future Enhancements
+
+- Integrate real-time WhatsApp APIs such as Twilio.
+- Add GPT-based dynamic nutrition explanations.
+- Integrate realistic microbiome datasets such as the Human Microbiome Project (HMP).
+- Improve recommendation accuracy with additional real-world data.
+- Add interactive charts, chat history and user profiles.
+
+## 🎯 Project Objective
+
+To develop a personalized nutrition recommendation platform that combines gut microbiome information, machine learning and dietary insights to support more personalized food choices.
+
